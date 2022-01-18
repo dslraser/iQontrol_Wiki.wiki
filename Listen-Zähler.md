@@ -339,9 +339,10 @@
 <details>
 <summary>Wiki Listen/Zähler Handy Video: (<ins>klick to open</ins>)</summary>
 
-![2126756907397437503-_2_](https://user-images.githubusercontent.com/32881445/150006300-92027b2f-bec1-42be-998b-ae911c8acce2.gif)
+![RPReplay_Final1642532170 (4)](https://user-images.githubusercontent.com/32881445/150008902-fe4f7023-c1cd-4583-89dc-1580c2190983.gif)
 
 </details>
+
 
 
 [![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://user-images.githubusercontent.com/32881445/150001906-fff423c3-03e9-4afe-9617-f12e27d8b496.MP4)
