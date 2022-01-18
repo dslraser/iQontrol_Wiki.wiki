@@ -272,7 +272,17 @@
 
 <details>
 <summary>Blockly Downloads: (<ins>klick to open</ins>)</summary>
-[Batterien_Ueberschrift_LOWBAT](https://github.com/dslraser/iQontrol_Wiki/files/7889239/iQontrol_Batterien_LOWBAT_Ueberschrift.zip)
+[iQontrol_Batterien_LOWBAT_Ueberschrift.zip](https://github.com/dslraser/iQontrol_Wiki/files/7889239/iQontrol_Batterien_LOWBAT_Ueberschrift.zip)
+[iQontrol_Batterien_Volt_Ueberschrift.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891183/iQontrol_Batterien_Volt_Ueberschrift.zip)
+[iQontrol_Bewegungsmelder_Ueberschrift.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891185/iQontrol_Bewegungsmelder_Ueberschrift.zip)
+[iQontrol_Fenster_Ueberschrift.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891187/iQontrol_Fenster_Ueberschrift.zip)
+[iQontrol_Lichter_Ueberschrift.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891192/iQontrol_Lichter_Ueberschrift.zip)
+[iQontrol_Luftfeuchtigkeit_Ueberschrift.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891194/iQontrol_Luftfeuchtigkeit_Ueberschrift.zip)
+[iQontrol_Rollos_Ueberschrift.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891199/iQontrol_Rollos_Ueberschrift.zip)
+[iQontrol_Steckdosen_Ueberschrift.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891200/iQontrol_Steckdosen_Ueberschrift.zip)
+[iQontrol_Temperaturen_Ueberschrift.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891205/iQontrol_Temperaturen_Ueberschrift.zip)
+[iQontrol_Tueren_Ueberschrift.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891208/iQontrol_Tueren_Ueberschrift.zip)
+
 </details>
 
 
