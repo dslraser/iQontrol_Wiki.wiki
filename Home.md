@@ -1,1 +1,1 @@
-Welcome to the iQontrol_Wiki!
+iQontrol Wiki Bilder!
