@@ -2,7 +2,7 @@
 <summary>Wiki Bilder Listen/Zähler: (<ins>klick to open</ins>)</summary>
 </details>
 
-# -Beispiel Fensterliste Teil 1
+# -Beispiel Fensterliste Vorarbeiten
 
 
 ```diff
@@ -59,7 +59,7 @@
 
 * Wenn es solche alias gibt, die einer Aufzählung zugeordnet sind, dann geht es im iQontrol Backend weiter.
 
-# -Beispiel Fensterliste Teil 2
+# -Beispiel Fensterliste anlegen
 
 ```diff
 -Teil 2-
@@ -120,7 +120,19 @@
 <img width="600" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931363134313239312d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34382e34382d726573697a65642e706e67" src="https://user-images.githubusercontent.com/32881445/149938711-e13c1132-ef21-43e1-976f-ea4a65329b77.png">
 
 ```diff
--Fenster_geoeffnet_oder_gekippt auf dem Bleistift rechts anklicken.
+-Fenster_geoeffnet_oder_gekippt auf dem Bleistift rechts anklicken.  
+-Beide Datenpunkte addieren.
+```
+
+```diff
+-Es kann sein, das man an einigen Stellen zuvor zwischen speichern muss.  
+-Damit werden die Listen angelegt und sind somit erst vorhanden sind.
+```
+
+# -Beispiel Fensterliste Widget anlegen
+
+```diff
+-Unter Geräte WIDGET AUTOMATISCH ERSTELLEN anklicken
 ```
 
 <img width="1289" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931363232353734322d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e35302e31312e706e67" src="https://user-images.githubusercontent.com/32881445/149938712-f39f568e-4f4a-40a2-a759-447b24f84e71.png">
