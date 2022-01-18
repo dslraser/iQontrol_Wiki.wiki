@@ -1,5 +1,5 @@
 <details>
-<summary>Wiki Bilder Listen/Zähler by dslraser: (<ins>klick to open</ins>)</summary>
+<summary>Wiki Bilder Listen/Zähler: (<ins>klick to open</ins>)</summary>
 
 
 </details>
