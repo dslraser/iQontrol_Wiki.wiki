@@ -159,13 +159,18 @@
 <img width="1299" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931363732323836302d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e35382e32362e706e67" src="https://user-images.githubusercontent.com/32881445/149938722-562fd6ad-5fb0-43ba-a913-4c021e2ef2eb.png">
 
 ```diff
-Unter Datapoint Detection für diese Art alias/Liste ändern auf name
+-Unter Datapoint Detection für diese Art alias/Liste ändern auf name
 ```
 
 `name;plainText`
 
 ```diff
-Widget erstmal erstellen/speichern und in der iQontrol View schauen was in der Liste steht.
+-Widget erstmal erstellen/speichern und in der iQontrol View schauen was in der Liste steht.
+```
+
+
+```diff
+-Wenn das Widget nun wieder bearbeitet werden soll, dann über den Bleistift rechts öffnen.
 ```
 
 <img width="1190" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931373233333831322d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31372e30362e32392e706e67" src="https://user-images.githubusercontent.com/32881445/149938724-aeb83b19-7e38-48fe-a237-23731814e6be.png">
