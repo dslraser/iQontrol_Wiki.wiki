@@ -225,12 +225,44 @@
 
 # -Ueberschriften dynamisch
 
+```diff
+-Wer dynamische Überschriften möchte:  
+-Ich verwende kleine Blockly um die Überschriften der Listen dynamisch mit Icon und Smileys zu versehen.  
+-Diese Icon oder Smileys verändern sich je nach Zustand der Geräte in den Listen.  
+-Diese Blockly erstellen in 0_userdata.0 jeweils zwei Datenpunkte.  
+-Einen für die HTML-Überschrift und einen um die Icon/Smileys an/aus schalten zu können.
+```
 
 <img width="1466" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634323234363136383536342d62696c6473636869726d666f746f2d323032322d30312d31352d756d2d31322e32382e30382e706e67" src="https://user-images.githubusercontent.com/32881445/149978258-dd914578-378b-4654-b8f7-a475698c4dde.png">
+
+```diff
+-Die Überschrift habe ich hier in den Widget Einstellungen verlinkt.
+```
+
 <img width="1311" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634323234363232343930362d62696c6473636869726d666f746f2d323032322d30312d31352d756d2d31322e32362e31352e706e67" src="https://user-images.githubusercontent.com/32881445/149978265-b1034605-5ddd-45c1-8690-f89a9feab10b.png">
+
+```diff
+-Beispiel:
+```
+
+`Temperaturen| {0_userdata.0.iQontrol.Listen.Temperaturen.Temperaturen_Ueberschrift}`
+
+```diff
+-Für die Icon im Blockly habe ich mir jeweils welche aus iQontrol ausgesucht.  
+-Um den Link zu finden und Dein gewünschtes Icon auszuwählen kannst Du es Dir so suchen  
+-(rechte Maustaste, Bildadresse kopieren) und in das Blockly einfügen.
+```
+
 <img width="305" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634323234363430383837382d62696c6473636869726d666f746f2d323032322d30312d31352d756d2d31322e32342e31342e706e67" src="https://user-images.githubusercontent.com/32881445/149978270-f8870d4e-f591-4da9-8bf1-4e997a73d91f.png">
+
+```diff
+-hier im Blockly einfügen
+```
+
 <img width="445" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634323234363438353737342d62696c6473636869726d666f746f2d323032322d30312d31352d756d2d31322e33342e32322e706e67" src="https://user-images.githubusercontent.com/32881445/149978271-d0bf4c9e-0b61-4c16-bf42-674adb11aec7.png">
 
-
+```diff
+-Bei mir sieht das dann so aus
+```
 
 
