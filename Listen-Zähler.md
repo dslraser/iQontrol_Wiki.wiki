@@ -2,7 +2,7 @@
 <summary>Wiki Bilder Listen/Zähler: (<ins>klick to open</ins>)</summary>
 </details>
 
-# -Beispiel Fensterliste Vorarbeiten
+# -Fensterliste Vorarbeiten
 
 
 ```diff
@@ -59,7 +59,7 @@
 
 * Wenn es solche alias gibt, die einer Aufzählung zugeordnet sind, dann geht es im iQontrol Backend weiter.
 
-# -Beispiel Fensterliste anlegen
+# -Fensterliste anlegen
 
 ```diff
 -Teil 2-
@@ -129,7 +129,7 @@
 -Damit werden die Listen angelegt und sind somit erst vorhanden sind.
 ```
 
-# -Beispiel Fensterliste Widget anlegen
+# -Fensterliste Widget anlegen
 
 ```diff
 -Unter Geräte WIDGET AUTOMATISCH ERSTELLEN anklicken
