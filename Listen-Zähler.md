@@ -296,3 +296,6 @@
 [2022-01-17_iqontrol_0_lists.json.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891281/2022-01-17_iqontrol_0_lists.json.zip)  
 [2022-01-17_iqontrol_0_selected_views.json.zip](https://github.com/dslraser/iQontrol_Wiki/files/7891282/2022-01-17_iqontrol_0_selected_views.json.zip)
 </details>
+
+
+## -Lichtliste
