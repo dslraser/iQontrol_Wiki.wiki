@@ -2,11 +2,12 @@
 <summary>Wiki Bilder Listen/Zähler: (<ins>klick to open</ins>)</summary>
 </details>
 
-# Beispiel Fensterliste
+# -Beispiel Fensterliste
 
 
-***
-<span style="color:red">Teil 1</span>
+```diff
+-Teil 1-
+```
 
 * Ich verwende alias'e in einem Ordner, also bei mir sind die alias'e in einem "Channel" / Ordner. 
 * Dieses Beispiel ist aber nur eine Möglichkeit von vielen Möglichkeiten den Selektor zu verwenden.
