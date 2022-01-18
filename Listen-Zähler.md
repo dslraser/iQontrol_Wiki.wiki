@@ -1,6 +1,3 @@
-<details>
-<summary>Wiki Bilder Listen/Zähler: (<ins>klick to open</ins>)</summary>
-</details>
 
 # -Fensterliste Vorarbeiten
 
@@ -266,5 +263,16 @@
 ```
 
 ![](https://user-images.githubusercontent.com/32881445/149987071-4f7e0405-9e7b-4cc4-bf57-6bbedbc98184.jpg)
+
+# Blockly Downloads
+
+```diff
+-Blockly downloads
+```
+
+<details>
+<summary>Blockly Downloads: (<ins>klick to open</ins>)</summary>
+
+</details>
 
 
