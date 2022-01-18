@@ -14,6 +14,48 @@
 
 <img width="600" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353539313534332d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e33392e32302d726573697a65642e706e67" src="https://user-images.githubusercontent.com/32881445/149938691-a8e98644-1f5b-4cce-9bc9-0c1427a34192.png">
 <img width="1461" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353538333831332d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e33392e30302e706e67" src="https://user-images.githubusercontent.com/32881445/149938686-1a5a98a9-f625-4a78-94f0-2f440c009141.png">
+
+* Hier der RAW eines solchen alias als Beispiel
+
+```
+{
+  "type": "state",
+  "common": {
+    "name": "Bad Fenster links",
+    "def": 0,
+    "type": "number",
+    "read": true,
+    "write": false,
+    "min": 0,
+    "max": 2,
+    "states": {
+      "0": "geschlossen",
+      "1": "gekippt",
+      "2": "geöffnet"
+    },
+    "role": "window.value",
+    "alias": {
+      "id": "hm-rpc.0.xxx.1.STATE"
+    },
+    "desc": "per Script erstellt",
+    "unit": ""
+  },
+  "native": {},
+  "from": "system.adapter.javascript.0",
+  "user": "system.user.admin",
+  "ts": 1615639416752,
+  "_id": "alias.0.Fenster.Bad_Fenster_links",
+  "acl": {
+    "object": 1636,
+    "state": 1636,
+    "owner": "system.user.admin",
+    "ownerGroup": "system.group.administrator"
+  }
+}
+```
+
+
+
 <img width="1327" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353638393530362d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34302e34302e706e67" src="https://user-images.githubusercontent.com/32881445/149938696-8fc798a1-a7c8-47e0-9f62-eb2ee170f000.png">
 <img width="1347" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353738353631332d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34322e34342e706e67" src="https://user-images.githubusercontent.com/32881445/149938698-c976a136-bf06-48b0-b876-d73f95b68ee0.png">
 <img width="1212" alt="68747470733a2f2f666f72756d2e696f62726f6b65722e6e65742f6173736574732f75706c6f6164732f66696c65732f313634313931353833373339352d62696c6473636869726d666f746f2d323032322d30312d31312d756d2d31362e34332e32312e706e67" src="https://user-images.githubusercontent.com/32881445/149938701-0f99303e-8f17-4ff4-9d5a-48565233f6fc.png">
